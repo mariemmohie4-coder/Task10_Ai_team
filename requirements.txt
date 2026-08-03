@@ -1,0 +1,13 @@
+# Data Manipulation & Analysis
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Machine Learning & Modeling
+scikit-learn>=1.3.0
+
+# Hyperparameter Optimization (Task 2)
+optuna>=3.0.0
+
+# Jupyter Notebook Environment
+jupyterlab>=4.0.0
+notebook>=7.0.0
